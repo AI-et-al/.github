@@ -1,0 +1,6 @@
+# Everything here but the widget's sources is written by the widget checker.
+*
+!.gitignore
+!widget.js
+!widget.json
+!look.json
