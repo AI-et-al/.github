@@ -1,0 +1,21 @@
+{"skill": "c088a724.19755c91", "harness": "1.1", 
+  "name": "Just Sitting",
+  "prompt": "Make me a widget you think I'll like: a log of my zazen sits, with Begin and End, the minutes sat today, the days in a row and the past days.",
+  "look": {
+    "level": 3,
+    "style": "Cushion ring",
+    "idea": "How long I sat today, and my row",
+    "hero": "Minutes sat today beside a ring that closes over one sit",
+    "archetype": "ring",
+    "palette": "light sky ground, deep blue ink and ring",
+    "type": "rounded, hero 34"
+  },
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {"kind": "clock", "origin": "inferred", "every": "second"},
+    {"kind": "clock", "origin": "inferred", "every": 1440}
+  ]
+}

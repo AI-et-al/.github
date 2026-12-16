@@ -1,0 +1,56 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "minutes sat today, Begin and End of a sit with a live clock, days in a row, the past days as marks",
+  "asked": "",
+  "theme": false,
+  "build": "tea",
+  "things": ["incense stick that burns down", "round sitting cushion", "bell bowl", "brushed circle", "tatami mat tiles", "wooden sounding board"],
+  "ideas": [
+    {
+      "name": "Incense stick",
+      "body": "one thin stick across the width that burns down over 40 minutes, with an ember dot, on near-black with ember orange",
+      "holds": "the stick's length is the time left of one stick, the number is minutes sat today",
+      "detail": "no smoke, no holder, no glow",
+      "own": true,
+      "ground": "#14161F #F2F3F7 #FF6A3D #8A8FA3; dark #14161F",
+      "type": "default",
+      "rows": "a day name over its minutes, a short bar per day",
+      "fit": 5
+    },
+    {
+      "name": "Cushion ring",
+      "body": "a round ring seen from above that closes over a sit, pale green on deep green",
+      "holds": "the ring is the share of 40 minutes, its middle the minutes today",
+      "detail": "no folds, no seams",
+      "own": false,
+      "ground": "#1F4D3A #FFFFFF #BFE3CF #8FB8A2; dark #12261D",
+      "type": "rounded",
+      "rows": "seven small circles for the week",
+      "fit": 4
+    },
+    {
+      "name": "Mat of days",
+      "body": "a grid of square tiles, one a day, darker the longer the sit, green on pale green",
+      "holds": "each tile is a day, its strength the minutes",
+      "detail": "no weave, no borders",
+      "own": false,
+      "ground": "#EAF3E3 #1C2A1E #3E7B4F #6F8A72; dark #141A12",
+      "type": "default",
+      "rows": "tiles only, the count beside them",
+      "fit": 3
+    },
+    {
+      "name": "Plain count",
+      "body": "a white card with ink and gray text, one deep green for the icon and the week's bars",
+      "holds": "the number is minutes today, the bars the last seven days",
+      "detail": "no object at all",
+      "own": false,
+      "ground": "#FFFFFF #111111 #6B7280 #2F6B4F; dark #121419",
+      "type": "default",
+      "rows": "day letter under its bar",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}
